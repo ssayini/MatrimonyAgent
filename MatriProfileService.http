@@ -1,0 +1,22 @@
+@MatriProfileService_HostAddress = http://localhost:5158
+
+ GET http://{MatriProfileService_HostAddress}/api/profiles/{userId}
+    Accept: application/json
+    ### Request Parameters ###
+    // userId: string - The ID of the user whose profile is being requested.
+    ### Response ###
+    // 200 OK
+    // Content-Type: application/json
+    {
+        "userId": "string",
+        "name": "string",
+        "email": "string",
+        "age": 0,
+        "bio": "string"
+    }
+    // 404 Not Found
+    {
+        "error": "Profile not found."
+    } 
+
+###
