@@ -12,7 +12,7 @@ namespace MatriProfileService.Controllers
         private readonly Kernel _kernel;
         public MatriAgentController(Kernel kernel) => _kernel = kernel;       
         public record AgentRequest(string Prompt);
-
+       
 
         [HttpPost("run")]
         public async Task<IActionResult> Run([FromBody] AgentRequest req)
